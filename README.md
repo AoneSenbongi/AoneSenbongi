@@ -17,7 +17,7 @@ VRでアバターの手に触れられたとき、現実の手にも触れられ
 
 [個人サイト](https://yamachikaseiya.com/)
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=AoneSenbongi&show_icons=true&rank_icon=github&theme=tokyonight" alt="AoneSenbongi's GitHub stats" />
