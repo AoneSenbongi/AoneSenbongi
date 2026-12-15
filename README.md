@@ -16,3 +16,14 @@ VRでアバターの手に触れられたとき、現実の手にも触れられ
 - **PhoneDesk** — USBでつないだAndroidをWindowsから操作するアプリ。scrcpyをベースに、USB自動接続や音声出力の切り替えを加えています。[リポジトリ](https://github.com/AoneSenbongi/PhoneDesk)
 
 [個人サイト](https://yamachikaseiya.com/)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AoneSenbongi&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="AoneSenbongi's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AoneSenbongi&layout=compact&theme=tokyonight" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AoneSenbongi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
