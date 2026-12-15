@@ -20,7 +20,7 @@ VRでアバターの手に触れられたとき、現実の手にも触れられ
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AoneSenbongi&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="AoneSenbongi's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AoneSenbongi&show_icons=true&rank_icon=github&theme=tokyonight" alt="AoneSenbongi's GitHub stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AoneSenbongi&layout=compact&theme=tokyonight" alt="Most used languages" />
 </p>
 
